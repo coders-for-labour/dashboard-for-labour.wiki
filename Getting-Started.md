@@ -42,6 +42,7 @@ Can someone please write the equivalent steps for WindowsOS.
 
 ### For MacOS
 Can someone please write the equivalent steps for MacOS.
+
 ----------
 
 After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
