@@ -21,7 +21,7 @@ Navigate to polymer-app directory then run ``` npm install ``` to fetch all the 
 Follow the steps below to run the app locally on your machine:
 
 1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
-Copy to content of example.conf into your nginx configue file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
+Copy the content of example.conf into your nginx configue file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
 
 2. You will need to add the server_name "local.dashboard.forlabour.com" to your hosts file.
 (example: 127.0.0.1         local.dashboard.forlabour.com).
