@@ -13,11 +13,10 @@ npm install bower -g
 To run the app locally on your machine you will need to run node-app and polymer-app.
 
 ### node-app
-Using the terminal navigate to your project directory and then go to node-app directory and run``` npm install ```to fetch all the dependencies, you can also run ``` gulp build ```.
+Navigate to node-app directory and run``` npm install ```to fetch all the dependencies, you can also run ``` gulp build ```.
 
-After npm finishes installing, navigate back to the root directory and then to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app.
-
-Next you will need to install bower (``` bower install ```), then you can run gulp build.
+### polyer-app
+Navigate to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app. Next you will need to install bower (``` bower install ```), then you can run gulp build.
 
 ----------
 
