@@ -4,11 +4,11 @@ First thing to do is to clone the repository to your machine.
 
 ``` git clone https://github.com/coders-for-labour/dashboard-for-labour.git ```
 
-You will need to install gulp and bower globally.
+Then you will need to install gulp and bower globally.
 ```
 npm install gulp-cli -g
 
-npm install -g bower
+npm install bower -g
 ```
 Using the terminal navigate to your project directory and then go to node-app directory and run``` npm install ```to fetch all the dependencies, you can also run ``` gulp build ```.
 
