@@ -18,7 +18,6 @@ Node is handling the authentication, connecting twitter, etc.
 
 Polymer is for the front-end development which is used to render the browser content. 
 
-----------
 ## Installation
 
 First thing to do is to fork the dashboard-for-labour repository to your github account then clone it.
