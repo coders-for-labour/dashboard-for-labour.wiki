@@ -67,7 +67,7 @@ Can someone please write the equivalent steps for MacOS.
 
 ----------
 
-After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
+After finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com] and you should see the home page of the dashboard but you will not have access to the other pages.
 
 If you try to run the node-app without having the content of the environment file you will get an error.
 
