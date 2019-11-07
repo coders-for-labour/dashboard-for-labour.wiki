@@ -1,16 +1,16 @@
-Instructions for getting a development environment set up
+Instructions for getting a development environment set up.
 
-git clone https://github.com/coders-for-labour/dashboard-for-labour.git
+``` git clone https://github.com/coders-for-labour/dashboard-for-labour.git ```
 
-make sure that you are on feature/working-state branch
+install gulp and bower globally.
 ```javascript
-install gulp globally
-
 npm install gulp-cli -g
+
+bower install
 ```
 inside of your project root directory change directory to node-app
 
-after that ``` npm install ``` to fetch all the dependencies, you can also run gulp build at that point.
+after that ``` npm install ``` to fetch all the dependencies, you can also run ``` gulp build ``` at that point.
 
 go back to the root directory and change directory to polymer-app
 
