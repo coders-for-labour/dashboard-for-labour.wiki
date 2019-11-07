@@ -1,6 +1,6 @@
 Instructions for getting a development environment set up.
 
-First thing to do is to clone the repository to your machine using the command below.
+First thing to do is to clone the repository to your machine.
 
 ``` git clone https://github.com/coders-for-labour/dashboard-for-labour.git ```
 
