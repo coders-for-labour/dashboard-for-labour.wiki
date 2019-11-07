@@ -46,7 +46,7 @@ In order to run the app locally on your machine using nginx follow the steps bel
 ### For Linux
 1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
 Copy the content of example.conf into your nginx configue file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
-
+[I'm an inline-style link]
 2. You will need to add the server_name "local.dashboard.forlabour.com" to your hosts file.
 (example: 127.0.0.1         local.dashboard.forlabour.com).
 
@@ -67,7 +67,7 @@ Can someone please write the equivalent steps for MacOS.
 
 ----------
 
-After finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com link] and you should see the home page of the dashboard but you will not have access to the other pages.
+After finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com link](#) and you should see the home page of the dashboard but you will not have access to the other pages.
 
 If you try to run the node-app without having the content of the environment file you will get an error.
 
