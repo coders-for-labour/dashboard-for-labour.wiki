@@ -2,7 +2,7 @@ Instructions for getting a development environment set up.
 
 In order to do development on this app you will need the content of the .development.env file.
 
-We have created a buttress instance to do all the work and that's why you will need the content of the environment file. But feel free to create your own buttress instance and fill the environment file with the right values.
+We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app. But feel free to create your own buttress instance and fill the environment file with the right values.
 
 ----------
 
@@ -56,4 +56,4 @@ After finishing these steps you will be able to go to your local url "local.dash
 
 If you try to run the node-app without having the content of the environment file you will get an error.
 
-After receiving the content file of the environment file you will need to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```. Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
+After receiving the content file of the environment file you will need to change the D4L_APP_PATH to directory of your project (example: D4L_APP_PATH=/home/"your-username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```. Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
