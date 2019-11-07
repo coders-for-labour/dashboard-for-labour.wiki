@@ -1,6 +1,6 @@
 Instructions for getting a development environment set up.
 
-First thing to do is to fork the repository to your github account then clone it.
+First thing to do is to fork the dashboard-for-labour repository to your github account then clone it.
 
 ``` git clone https://github.com/"your-username"/dashboard-for-labour.git ```
 
