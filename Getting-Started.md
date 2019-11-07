@@ -56,6 +56,6 @@ After finishing these steps you will be able to go to your local url "local.dash
 
 If you try to run the node-app without having the content of the environment file you will get an error.
 
-After receiving the content file of the environment file you will need to change the D4L_APP_PATH to the directory of your project (example: D4L_APP_PATH=/home/"your-username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
+After receiving the content file of the environment file you will need to change the D4L_APP_PATH to the directory of your project (example: D4L_APP_PATH=/home/"your'-'username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
 
 Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
