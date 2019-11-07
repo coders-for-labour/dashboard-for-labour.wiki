@@ -6,7 +6,7 @@ Dashboard for labour consists of three major components:
 
 ### Buttress
 
-We use buttress to handle data storage for the app. We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app,so please contact us to get the content. But feel free to create your own buttress instance and fill the environment file with the right values.
+We use buttress to handle data storage for the app. We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app,so please contact us to get the content of the said file. But feel free to create your own buttress instance and fill the environment file with the right values.
 
 ### Node
 
