@@ -1,6 +1,7 @@
 Instructions for getting a development environment set up.
 
 In order to do development on this app you will need the content of the .development.env file.
+
 We have created a buttress instance to do all the work and that's why you will need the content of the environment file. But feel free to create your own buttress instance and fill the environment file with the right values.
 
 ----------
