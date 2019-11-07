@@ -10,7 +10,7 @@ npm install gulp-cli -g
 ```
 inside of your project root directory change directory to node-app
 
-after that npm install to fetch all the dependencies, you can also run gulp build at that point.
+after that ```javascript npm install ``` to fetch all the dependencies, you can also run gulp build at that point.
 
 go back to the root directory and change directory to polymer-app
 
