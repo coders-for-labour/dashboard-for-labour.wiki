@@ -6,7 +6,9 @@ Dashboard for labour consists of three major components:
 
 ### Buttress
 
-We use buttress to handle data storage for the app. We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app,so please contact us to get the content of the said file. But feel free to create your own buttress instance and fill the environment file with the right values.
+We use buttress to handle data storage for the app. We have created a dev buttress instance to do all the work and you will need to get the right values of the variable of the environment file to be able to run the app,so please contact us to get the content of the said file. But feel free to create your own buttress instance and assign the variables of the environment file with the right values, however, it is a complicated process to create a dev buttress instance so we would recommend that you contact us to get the right content and start with development right away.
+
+Here is the link for buttress: https://github.com/wearelighten/buttress-js
 
 ### Node
 
@@ -38,7 +40,7 @@ Navigate to polymer-app directory then run ``` npm install ``` to fetch all the 
 
 ----------
 You will need a web server to serve the static files as well as a node process to run the app.
-We use nginx to serve the files. Feel free to use any other web server.
+We use nginx to serve the files. But feel free to use any other web server, however, you will have to configure it yourself.
 
 In order to run the app locally on your machine using nginx follow the steps below:
 ### For Linux
