@@ -10,12 +10,12 @@ npm install gulp-cli -g
 ```
 inside of your project root directory change directory to node-app
 
-after that ```javascript npm install ``` to fetch all the dependencies, you can also run gulp build at that point.
+after that ``` npm install ``` to fetch all the dependencies, you can also run gulp build at that point.
 
 go back to the root directory and change directory to polymer-app
 
-after that npm install to fetch all the dependencies inside polymer-app.
-next you will need to install bower (bower install), then you can run gulp build
+after that ``` npm install ``` to fetch all the dependencies inside polymer-app.
+next you will need to install bower (``` bower install ```), then you can run gulp build
 
 ----------
 
@@ -26,4 +26,4 @@ copy to content of example.conf into your nginx configue file. You will need to 
 
 3- create .development.env file in the root directory of your project.
 you will be provided with the content of the enviroment file.
-after recieving the content you will need to rebuild polymer-app (gulp build inside polymer-app directory).
+after recieving the content you will need to rebuild polymer-app (``` gulp build ``` inside polymer-app directory).
