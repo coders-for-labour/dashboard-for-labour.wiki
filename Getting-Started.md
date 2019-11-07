@@ -68,7 +68,41 @@ Can someone please write the equivalent steps for MacOS.
 Note That: after finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com](#) and you should see the home page of the dashboard but you will not have access to the other pages because you do not have the node process running.
 
 ### Polymer app
-After receiving the content file of the environment file you will need to change the D4L_APP_PATH to the directory of your project (D4L_APP_PATH=/home/"your_username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
+After receiving the content file of the environment file and copying it into your environment file.
+
+D4L_SERVER_ID=
+
+D4L_SESSION_SECRET=
+D4L_APP_PATH=
+
+D4L_TEAM_API_URL=
+D4L_TEAM_API_TOTP_KEY=
+
+D4L_FB_APP_ID=
+D4L_FB_APP_SECRET=
+
+D4L_TWFY_API_KEY=
+
+D4L_CDN_URL=
+D4L_CDN_BUCKET=
+
+D4L_BUTTRESS_PROTOCOL=
+D4L_BUTTRESS_HOST=
+D4L_BUTTRESS_API_TOKEN=
+D4L_BUTTRESS_PUBLIC_ID=
+
+D4L_REDIS_HOST=
+D4L_REDIS_PORT=
+
+D4L_TW_CONSUMER_KEY=
+D4L_TW_CONSUMER_SECRET=
+D4L_TW_ACCESS_TOKEN=
+D4L_TW_ACCESS_TOKEN_SECRET=
+
+D4L_GOOGLE_CLIENT_ID=
+D4L_GOOGLE_CLIENT_SECRET=
+
+You will need to change the D4L_APP_PATH to the directory of your project (D4L_APP_PATH=/home/"your_username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
 
 
 ### Node app
