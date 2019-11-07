@@ -18,6 +18,8 @@ Navigate to node-app directory and run``` npm install ```to fetch all the depend
 Navigate to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app. Next you will need to ``` bower install ``` to fetch all the bower dependencies, then you have to run ``` gulp build```.
 
 ----------
+
+### For Linux
 Follow the steps below to run the app locally on your machine:
 
 1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
