@@ -1,16 +1,16 @@
 Instructions for getting a development environment set up.
 
+First thing to do is to clone the repository to your machine using the command below.
+
 ``` git clone https://github.com/coders-for-labour/dashboard-for-labour.git ```
 
-install gulp and bower globally.
-```javascript
+You will need to install gulp and bower globally.
+```
 npm install gulp-cli -g
 
-bower install
+npm install -g bower
 ```
-inside of your project root directory change directory to node-app
-
-after that ``` npm install ``` to fetch all the dependencies, you can also run ``` gulp build ``` at that point.
+Using the terminal navigate to your project directory and then go to node-app directory and run``` npm install ```to fetch all the dependencies, you can also run ``` gulp build ```.
 
 go back to the root directory and change directory to polymer-app
 
