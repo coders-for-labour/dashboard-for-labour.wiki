@@ -36,5 +36,7 @@ Contact us and you will be provided with the content of the environment file.
 6. You will need to reload nginx ```service nginx reload```.
 
 After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
+
 If you try to run the node-app without having the content of the environment file you will get an error.
+
 After receiving the content file of the environment file you will need to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```. Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
