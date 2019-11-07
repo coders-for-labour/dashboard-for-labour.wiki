@@ -14,7 +14,7 @@ npm install bower -g
 #### node-app
 Navigate to node-app directory and run``` npm install ```to fetch all the dependencies, also you will have to run ``` gulp build ```.
 
-#### polyer-app
+#### polymer-app
 Navigate to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app. Next you will need to ``` bower install ``` to fetch all the bower dependencies, then you have to run ``` gulp build```.
 
 ----------
