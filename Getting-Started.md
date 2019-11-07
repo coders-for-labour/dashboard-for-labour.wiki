@@ -26,14 +26,14 @@ Copy to content of example.conf into your nginx configue file. You will need to 
 2. You will need to add the server_name "local.dashboard.forlabour.com" to your hosts file.
 (example: 127.0.0.1         local.dashboard.forlabour.com).
 
-2. Create a symbolic link of the nginx.conf file in your nginx sites-enabled folder.
+3. Create a symbolic link of the nginx.conf file in your nginx sites-enabled folder.
 
-3- Create .development.env file in the root directory of your project.
+4. Create .development.env file in the root directory of your project.
 Contact us and you will be provided with the content of the environment file.
 
-4. Inside polymer-app directory you will need to create a log folder.
+5. Inside polymer-app directory you will need to create a log folder.
 
-5. You will need to reload nginx ```service nginx reload```.
+6. You will need to reload nginx ```service nginx reload```.
 
 After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
 If you try to run the node-app without having the content of the environment file you will get an error.
