@@ -3,11 +3,11 @@ Instructions for getting a development environment set up
 git clone https://github.com/coders-for-labour/dashboard-for-labour.git
 
 make sure that you are on feature/working-state branch
-
+```javascript
 install gulp globally
 
 npm install gulp-cli -g
-
+```
 inside of your project root directory change directory to node-app
 
 after that npm install to fetch all the dependencies, you can also run gulp build at that point.
