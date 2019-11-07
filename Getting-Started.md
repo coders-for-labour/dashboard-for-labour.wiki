@@ -1,8 +1,8 @@
 Instructions for getting a development environment set up.
 
-First thing to do is to clone the repository to your machine.
+First thing to do is to fork the repository to your github account then clone it.
 
-``` git clone https://github.com/coders-for-labour/dashboard-for-labour.git ```
+``` git clone https://github.com/"your-username"/dashboard-for-labour.git ```
 
 Then you will need to install gulp and bower globally.
 ```
@@ -10,22 +10,31 @@ npm install gulp-cli -g
 
 npm install bower -g
 ```
-To run the app locally on your machine you will need to run node-app and polymer-app.
-
-### node-app
+### Setting-up node-app and polymer-app
+#### node-app
 Navigate to node-app directory and run``` npm install ```to fetch all the dependencies, you can also run ``` gulp build ```.
 
-### polyer-app
+#### polyer-app
 Navigate to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app. Next you will need to install bower (``` bower install ```), then you can run gulp build.
 
 ----------
+Follow the steps below to run the app locally on your machine:
 
-1- Inside polymer-app directory you will need to create a log folder.
-
-2- Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
+1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
 Copy to content of example.conf into your nginx configue file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
 
-3- Create .development.env file in the root directory of your project.
-Contact us and you will be provided with the content of the enviroment file.
+2. You will need to add the server_name "local.dashboard.forlabour.com" to your hosts file.
+(example: 127.0.0.1         local.dashboard.forlabour.com).
 
-After recieving the content you will need to rebuild polymer-app (``` gulp build ``` inside polymer-app directory).
+2. Create a symbolic link of the nginx.conf file in your nginx sites-enabled folder.
+
+3- Create .development.env file in the root directory of your project.
+Contact us and you will be provided with the content of the environment file.
+
+4. Inside polymer-app directory you will need to create a log folder.
+
+5. You will need to reload nginx ```service nginx reload```.
+
+After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
+If you try to run the node-app without having the content of the environment file you will get an error.
+After receiving the content file of the environment file you will need to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```. Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
