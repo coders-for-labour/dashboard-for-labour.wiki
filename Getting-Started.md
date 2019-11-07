@@ -1,4 +1,4 @@
-Instructions for getting a development environment set up.
+## development environment
 
 In order to do development on this app you will need the content of the .development.env file.
 
