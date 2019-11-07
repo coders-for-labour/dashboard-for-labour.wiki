@@ -41,6 +41,7 @@ Navigate to polymer-app directory then run ``` npm install ``` to fetch all the 
 You will need a web server to serve the static files as well as a node process to run the app.
 We use nginx to serve the files. But feel free to use any other web server, however, you will have to configure it yourself.
 
+### Nginx
 In order to run the app locally on your machine using nginx follow the steps below:
 ### For Linux
 1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
@@ -58,17 +59,19 @@ Contact us and you will be provided with the content of the environment file.
 
 6. You will need to test nginx ```nginx -t```, then reload nginx ```service nginx reload```.
 
-### For Windows
+#### For Windows
 Can someone please write the equivalent steps for WindowsOS.
 
-### For MacOS
+#### For MacOS
 Can someone please write the equivalent steps for MacOS.
 
+Note That: after finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com](#) and you should see the home page of the dashboard but you will not have access to the other pages because you do not have the node process running.
 
-After finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com](#) and you should see the home page of the dashboard but you will not have access to the other pages.
-
-If you try to run the node-app without having the content of the environment file you will get an error.
-
+### Polymer app
 After receiving the content file of the environment file you will need to change the D4L_APP_PATH to the directory of your project (D4L_APP_PATH=/home/"your_username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
 
+
+### Node app
 Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
+
+If you try to run the node-app without having the content of the environment file you will get an error.
