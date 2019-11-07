@@ -1,7 +1,20 @@
 ## development environment
-In order to do development on this app you will need the content of the .development.env file.
+Dashboard for labour consists of three major components:
+1. Buttress instance.
+2. Node process.
+3. Polymer app.
 
-We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app. But feel free to create your own buttress instance and fill the environment file with the right values.
+### Buttress
+
+We use buttress to handle data storage for the app. We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app,so please contact us to get the content. But feel free to create your own buttress instance and fill the environment file with the right values.
+
+### Node
+
+Node is handling the authentication, connecting twitter, etc.
+
+### Polymer
+
+Polymer is for the front-end development which is used to render the browser content. 
 
 ----------
 
