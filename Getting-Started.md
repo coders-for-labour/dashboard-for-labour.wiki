@@ -20,7 +20,7 @@ Navigate to polymer-app directory then run ``` npm install ``` to fetch all the 
 ----------
 We use nginx to serve the files. Feel free to use any other web server.
 
-Nginx steps are stated below in order to run the app locally on your machine:
+In order to run the app locally on your machine using nginx follow the steps below:
 ### For Linux
 1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
 Copy the content of example.conf into your nginx configue file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
