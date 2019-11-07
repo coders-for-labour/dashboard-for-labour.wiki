@@ -36,6 +36,7 @@ Contact us and you will be provided with the content of the environment file.
 5. Inside polymer-app directory you will need to create a log folder.
 
 6. You will need to reload nginx ```service nginx reload```.
+----------
 
 After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
 
