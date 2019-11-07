@@ -18,7 +18,7 @@ Navigate to node-app directory and run``` npm install ```to fetch all the depend
 Navigate to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app. Next you will need to ``` bower install ``` to fetch all the bower dependencies, then you have to run ``` gulp build```.
 
 ----------
-You will need a web server to serve the static files as well as a node process.
+You will need a web server to serve the static files as well as a node process to run the app.
 We use nginx to serve the files. Feel free to use any other web server.
 
 In order to run the app locally on your machine using nginx follow the steps below:
