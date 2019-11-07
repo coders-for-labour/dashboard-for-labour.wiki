@@ -70,6 +70,7 @@ Note That: after finishing these steps you will be able to go to your local url 
 ### Polymer app
 After receiving the content file of the environment file and copying it into your environment file.
 
+```
 D4L_SERVER_ID=
 
 D4L_SESSION_SECRET=
@@ -113,6 +114,7 @@ D4L_TW_ACCESS_TOKEN_SECRET=
 D4L_GOOGLE_CLIENT_ID=
 
 D4L_GOOGLE_CLIENT_SECRET=
+```
 
 You will need to change the D4L_APP_PATH to the directory of your project (D4L_APP_PATH=/home/"your_username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
 
