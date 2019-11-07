@@ -18,10 +18,10 @@ Navigate to node-app directory and run``` npm install ```to fetch all the depend
 Navigate to polymer-app directory then run ``` npm install ``` to fetch all the dependencies inside polymer-app. Next you will need to ``` bower install ``` to fetch all the bower dependencies, then you have to run ``` gulp build```.
 
 ----------
+We use nginx to serve the files. Feel free to use any other web server.
 
+Nginx steps are stated below in order to run the app locally on your machine:
 ### For Linux
-Follow the steps below to run the app locally on your machine:
-
 1. Inside nginx folder you will need to create nginx configue file ( example: d4lb.conf ).
 Copy the content of example.conf into your nginx configue file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
 
@@ -35,7 +35,13 @@ Contact us and you will be provided with the content of the environment file.
 
 5. Inside polymer-app directory you will need to create a log folder.
 
-6. You will need to reload nginx ```service nginx reload```.
+6. You will need to test nginx ```nginx -t```, then reload nginx ```service nginx reload```.
+
+### For Windows
+Can someone please write the equivalent steps for WindowsOS.
+
+### For MacOS
+Can someone please write the equivalent steps for MacOS.
 ----------
 
 After finishing these steps you will be able to go to your local url "local.dashboard.forlabour.com" and you should see the home page of the dashboard but you will not have access to the other pages.
