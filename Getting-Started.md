@@ -1,5 +1,4 @@
 ## development environment
-
 In order to do development on this app you will need the content of the .development.env file.
 
 We have created a buttress instance to do all the work and you will need to get the values of the environment file to be able to run the app. But feel free to create your own buttress instance and fill the environment file with the right values.
