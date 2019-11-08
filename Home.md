@@ -18,16 +18,6 @@ It comprises two PWAs (built on Node.JS and a Web Components Front End). One con
 
 Automated Avatar changing is irrelevant now but the other features are valuable and we’re looking at introducing tools for disseminating debunk and fact-check resources.
 
-## #GE2019
-
-Things have moved on since 2019. We’d love to introduce some features but we need to be pragmatic and create a useful dashboard first and foremost. Most importantly, the avatar change stuff is no longer really required (it was mostly for Facebook and now that functionality is baked-in).
-
-We love the Tweet Storm functionality and would like to push that quite hard. We also love the meme stuff that wasn’t allowed into the official app.
-
-The vision is that D4L will have sections based on key policy areas and real-time news. Thunderclap will be available in each section alongside resources for debunking. A key new feature that we want is that users will be able to quickly generate image assets that they can get a URL for to drop into their timelines / comment threads. These images would be linked 
-
-Stretch goal is to link up with Momentum to publicise their events stuff for users.
-
 ## How To Help
 
 If you’d like to get involved, ping me on the Dashboard for Labour channel on Discord and I’ll add you as a contributor to this document.
