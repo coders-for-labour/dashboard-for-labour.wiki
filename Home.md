@@ -29,7 +29,7 @@ Stretch goal is to link up with Momentum to publicise their events stuff for use
 ## Proposed UI Update
 
 ### Topics
-
+![](images/image1.png)
 
 ## 
 
