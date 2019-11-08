@@ -28,24 +28,6 @@ The vision is that D4L will have sections based on key policy areas and real-tim
 
 Stretch goal is to link up with Momentum to publicise their events stuff for users.
 
-## Proposed UI Update
-
-### Topics
-![](images/image5.png)
-
-## 
-![](images/image1.png)
-
-### Topic
-![](images/image3.png)
-
-### Social
-![](images/image2.png)
-
-## 
-![](images/image4.png)
-
-
 ## How To Help
 
 If you’d like to get involved, ping me on the Dashboard for Labour channel on Discord and I’ll add you as a contributor to this document.
