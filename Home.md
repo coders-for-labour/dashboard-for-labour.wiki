@@ -3,28 +3,23 @@ Digital Campaigning Dashboard for Labour Activists
 
 ***
 
-Developers, please see our [Getting Started Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Getting-Started) on how to get up and running!
-
 ## WTF?
 
-Dashboard for Labour (D4L) has four main functions currently:
+Dashboard for Labour (D4L) is based mostly around topics (and sub-topics) and issues; topics can be national or constituency level and the content around topics is presented through issues, of which it's anticipated there will be lots. 
 
-1. Automated Avatar Changing
-2. Tweet Storm
-3. Memes
-4. Constituency tools (inc. marginals)
-
-It comprises two PWAs (built on Node.JS and a Web Components Front End). One consumer facing and one admin panel. The Admin panel curates content that can be instantly published & unpublished to the consumer-facing app in realtime.
-
-Automated Avatar changing is irrelevant now but the other features are valuable and we’re looking at introducing tools for disseminating debunk and fact-check resources.
+The goal for Issues is to present source articles/video links and a series of response articles/video/social links alongside as many image resources to help normal people share positive messages on social media. All of this is meant to be getting updated in real-time by a bunch of volunteers.
 
 ## How To Help
 
 ### Developers
 We can use people with Node.js skills, front end web skills (particularly experience with setting up PWAs).
 
-### Content
+Please see our [Getting Started Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Getting-Started) on how to get up and running.
+
+### Content & Design
 We need a trusted team of people to provide useful content to push through into the dashboard in as close to real-time as possible. The value in the dashboard will be in providing high quality content as shit goes down. 
+
+Please see our [Content & Design Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Content-And-Design) on how to get contributing.
 
 ## History
 
