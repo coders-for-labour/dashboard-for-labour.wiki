@@ -7,8 +7,6 @@ Summary: [need content]
 #### Withdrawal Agreement
 Summary: [need content]
 
-***
-
 #### Parliament vs The People
 Summary: [need content]
 
