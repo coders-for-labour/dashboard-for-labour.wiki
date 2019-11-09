@@ -16,7 +16,7 @@ All of this is meant to be getting updated in real-time by a bunch of volunteers
 ### Developers
 We can use people with Node.js skills, front end web skills (particularly experience with setting up PWAs).
 
-Please see our [Getting Started Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Getting-Started) on how to get up and running.
+Please see our [Getting Started Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Developers---Getting-Started) on how to get up and running.
 
 We have developed many of the core features needed for the app already including fully functional 'Thunderclaps'. We're trying to create some 'good first job' issues to make it as easy as possible for new contributors.
 
