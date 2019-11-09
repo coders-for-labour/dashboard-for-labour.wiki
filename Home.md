@@ -19,7 +19,7 @@ Please see our [Getting Started Guide](https://github.com/coders-for-labour/dash
 ### Content & Design
 We need a trusted team of people to provide useful content to push through into the dashboard in as close to real-time as possible. The value in the dashboard will be in providing high quality content as shit goes down. 
 
-Please see our [Content & Design Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Content-And-Design) on how to get contributing.
+Please see our [Content & Design Guide](https://github.com/coders-for-labour/dashboard-for-labour/wiki/Content-&-Design) on how to get contributing.
 
 ## History
 
