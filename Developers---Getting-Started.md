@@ -84,7 +84,10 @@ Contact us and you will be provided with the content of the environment file.
 
 7. Inside polymer-app directory you will need to create a log folder.
 
-8. You will need to test nginx ```nginx -t```, then reload nginx ```service nginx reload```.
+8. To have launchd start nginx now and restart at login:
+  ```brew services start nginx```
+   Or, if you don't want/need a background service you can just run:
+  ```nginx```
 
 Note That: after finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com](#) and you should see the home page of the dashboard but you will not have access to the other pages because you do not have the node process running.
 
