@@ -63,7 +63,28 @@ Contact us and you will be provided with the content of the environment file.
 Can someone please write the equivalent steps for WindowsOS.
 
 #### For MacOS
-Can someone please write the equivalent steps for MacOS.
+
+1. Install [Homebrew](https://brew.sh/)
+
+2. Install nginx: ```brew install nginx```
+
+3. Inside nginx folder you will need to create nginx configure file ( example: d4lb.conf ).
+Copy the content of example.conf into your nginx configure file. You will need to change the access_log, error_log and root paths by changing /pathtoproject/ to the actual path on your machine.
+[I'm an inline-style link]
+
+3. You will need to add the server_name "local.dashboard.forlabour.com" to your /etc/hosts file.
+(example: 127.0.0.1         local.dashboard.forlabour.com).
+
+4. Ensure your /etc/hosts file changes are applied: ```sudo killall -HUP mDNSResponder```
+
+5. Create a symbolic link of the nginx.conf file in your nginx sites-enabled folder.
+
+6. Create .development.env file in the root directory of your project.
+Contact us and you will be provided with the content of the environment file.
+
+7. Inside polymer-app directory you will need to create a log folder.
+
+8. You will need to test nginx ```nginx -t```, then reload nginx ```service nginx reload```.
 
 Note That: after finishing these steps you will be able to go to your local url [local.dashboard.forlabour.com](#) and you should see the home page of the dashboard but you will not have access to the other pages because you do not have the node process running.
 
