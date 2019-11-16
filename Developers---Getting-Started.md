@@ -1,14 +1,19 @@
 ## Background
-Dashboard for labour consists of three major components:
+Dashboard for labour consists of four major components:
 1. Buttress instance.
-2. Node process.
-3. Polymer app.
+2. Redis instance
+3. Node process.
+4. Polymer app.
 
 ### Buttress
 
 We use buttress to handle data storage for the app. We have created a dev buttress instance to do all the work and you will need to get the right values of the variable of the environment file to be able to run the app,so please contact us to get the content of the said file. But feel free to create your own buttress instance and assign the variables of the environment file with the right values, however, it is a complicated process to create a dev buttress instance so we would recommend that you contact us to get the right content and start with development right away.
 
 Here is the link for buttress: https://github.com/wearelighten/buttress-js
+
+### Redis
+
+Redis is required for local data storage. You may install Redis using your OS' preferred method here: https://redis.io/
 
 ### Node
 
