@@ -145,8 +145,9 @@ D4L_GOOGLE_CLIENT_ID=
 D4L_GOOGLE_CLIENT_SECRET=
 ```
 
-You will need to change the D4L_APP_PATH to the directory of your project (D4L_APP_PATH=/home/"your_username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
+You will need to set the D4L_APP_HOST to the domain you specified in your nginx configuration (i.e. ```local.dashboard.forlabour.com```). This ensures that authentication via social media will return you to the correct local URL.
 
+You will also need to change the D4L_APP_PATH to the directory of your project (D4L_APP_PATH=/home/"your_username"/projects/dashboard-for-labour), then you will have to rebuild the polymer-app. Navigate to polymer-app directory and run ``` gulp build ```.
 
 ### Node app
 Next step is to navigate to node-app/src and then run ``` node app ```. Now if you go to your local url you will have access to the database and other pages and you will be able to see any changes you make to the code.
