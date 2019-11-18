@@ -3,6 +3,8 @@ Topic Editors are at the heart of Dashboard for Labour (D4L). We want to create 
 
 We need Topic Editors to follow news around their Topic in real-time paying particular attention to lies and hostile news and providing quick summaries, background, insights and resources from around the internet. 
 
+The goal is not to produce a static set of data so much as to follow stories in real-time and provide resources linked to what people are going to be talking about today and in the next few days.
+
 The main point is to put these resources in end-users hands to take Labour's positive policies and stories out onto the wider-internet.
 
 Being a topic editor is demanding.
